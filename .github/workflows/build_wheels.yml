@@ -23,9 +23,9 @@ on:
   schedule:
     - cron: '10 2 * * *'
   push:
-    branches: ['master', 'release-*']
+    branches: ['master', 'release-*', 'chao/winarm64']
     tags: 'v*'
-    paths: ['sdks/python/**', 'model/**', 'release/**']
+    paths: ['sdks/python/**', 'model/**', 'release/**', '.github/workflows/build_wheels.yml']
   pull_request:
     branches: ['master', 'release-*']
     paths: ['sdks/python/**', 'model/**', 'release/**']
